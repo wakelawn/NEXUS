@@ -1,0 +1,14 @@
+[workspace]
+members = ["crates/nexus-core", "crates/nexus-platform", "crates/nexus-ui", "crates/nexus-ipc", "crates/nexus-daemon", "crates/nexus-cli", "crates/nexus-security", "crates/nexus-storage"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

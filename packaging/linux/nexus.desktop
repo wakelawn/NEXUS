@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=NEXUS
+Comment=Monitor tasks launched through NEXUS
+Exec=nexus monitor
+TryExec=nexus
+Icon=utilities-system-monitor
+Terminal=false
+Categories=Development;Utility;

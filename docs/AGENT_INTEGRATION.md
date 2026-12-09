@@ -1,0 +1,7 @@
+# Agent integration decisions
+
+The CLI can launch agents on PATH as monitored foreground processes. No structured agent approval adapter is enabled. The host's Codex CLI 0.170.0 generated its App Server JSON schemas locally. The generated schemas show the one-time and persistent decisions as separate values and expose `approvalPolicy`, `sandbox`, and `ephemeral` in thread setup. This is a schema check, not an approval round-trip test. Claude and Gemini executables were not found on PATH.
+
+- [Codex App Server](https://developers.openai.com/codex/app-server): server-initiated command and file-change approval requests carry thread and turn IDs. Only consider the original one-time decision, correlated with the JSON-RPC ID, transport, thread, turn and item. Verify resolution and use distinct UI for network permissions. Never emit session or policy amendments from the one-time action.
+- [Claude Code PermissionRequest](https://code.claude.com/docs/en/hooks#permissionrequest): structured tool input and a native decision channel, with coverage gaps including sandboxed network prompts. Do not treat notification hooks as authorization channels or return rule changes.
+- [Gemini CLI hook reference](https://geminicli.com/docs/hooks/reference/): `BeforeTool` supports structured input and blocking, but it is not evidence of a general one-shot reply to a native permission prompt. Keep monitoring-only pending verification of that contract.

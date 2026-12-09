@@ -1,0 +1,56 @@
+#nexus { background: transparent; color: #fff; }
+#nexus.companion { background-image: linear-gradient(to bottom, #16161b, #080808); }
+#nexus label { color: #fff; }
+#nexus #island {
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 24px;
+  box-shadow: none;
+  padding: 2px 12px;
+  min-width: 0;
+  min-height: 0;
+}
+#nexus #island:hover { background-color: rgba(255,255,255,0.045); }
+#nexus #island:focus { border-color: #60a5fa; }
+#nexus #glyph { color: #60a5fa; font-size: 16px; }
+#nexus #activity { color: #60a5fa; }
+#nexus #primary { font-weight: 700; font-size: 13px; }
+#nexus #status, #nexus .muted { color: #a1a1aa; font-size: 11px; }
+#nexus .active #status, #nexus .active #glyph { color: #60a5fa; }
+#nexus .success #status, #nexus .success #glyph { color: #34d399; }
+#nexus .error #status, #nexus .error #glyph { color: #f87171; }
+#nexus .review #status, #nexus .review #glyph { color: #fbbf24; }
+#nexus #body { padding: 1px 14px 13px; }
+#nexus #section { font-size: 11px; font-weight: 700; color: #a1a1aa; }
+#nexus #panel {
+  background-color: #141414;
+  border: 1px solid #27272a;
+  border-radius: 13px;
+  padding: 9px 11px;
+}
+#nexus #payload { font-family: monospace; font-size: 11px; }
+#nexus button {
+  background-image: none;
+  background-color: #19191b;
+  color: #fff;
+  border: 1px solid #303035;
+  border-radius: 9px;
+  box-shadow: none;
+  text-shadow: none;
+  padding: 2px 9px;
+  min-height: 27px;
+}
+#nexus button:hover { background-color: #26262b; }
+#nexus button:focus { border-color: #60a5fa; }
+#nexus button#approve { background-color: #173754; border-color: #39658d; }
+#nexus button#approve:hover { background-color: #204d73; }
+#nexus button#deny { color: #fca5a5; }
+#nexus button:disabled, #nexus button#approve:disabled, #nexus button#deny:disabled {
+  background-color: #111112;
+  border-color: #252529;
+}
+#nexus button:disabled label { color: #77777e; }
+#nexus #facts { font-size: 13px; }
+#nexus progressbar trough, #nexus progressbar progress { min-height: 2px; border-radius: 2px; }
+#nexus progressbar trough { background-color: #27272a; }
+#nexus progressbar progress { background-color: #60a5fa; border-color: #60a5fa; }
